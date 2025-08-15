@@ -4,3 +4,4 @@
 - 2025-08-13: update license headers
 - 2025-08-14: add .env.example
 - 2025-08-15: reduce contract size
+- 2025-08-15: add events for tracking
