@@ -3,3 +3,4 @@
 - 2025-08-13: fix nonce handling in mint
 - 2025-08-13: update license headers
 - 2025-08-14: add .env.example
+- 2025-08-15: reduce contract size
