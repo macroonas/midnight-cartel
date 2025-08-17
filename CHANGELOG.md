@@ -6,3 +6,4 @@
 - 2025-08-15: reduce contract size
 - 2025-08-15: add events for tracking
 - 2025-08-17: add metadata generation script
+- 2025-08-17: add frontend skeleton
