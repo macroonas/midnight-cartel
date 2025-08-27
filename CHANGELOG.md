@@ -8,3 +8,4 @@
 - 2025-08-17: add metadata generation script
 - 2025-08-17: add frontend skeleton
 - 2025-08-17: update contract compiler
+- 2025-08-27: add CI workflow
