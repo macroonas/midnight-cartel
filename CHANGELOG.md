@@ -9,3 +9,4 @@
 - 2025-08-17: add frontend skeleton
 - 2025-08-17: update contract compiler
 - 2025-08-27: add CI workflow
+- 2025-08-29: refactor contract for gas efficiency
