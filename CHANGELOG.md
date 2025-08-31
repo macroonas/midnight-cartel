@@ -11,3 +11,4 @@
 - 2025-08-27: add CI workflow
 - 2025-08-29: refactor contract for gas efficiency
 - 2025-08-31: update license headers
+- 2025-08-31: reduce contract size
